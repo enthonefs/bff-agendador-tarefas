@@ -17,6 +17,6 @@ public class UsuarioResponseDTO {
     private String nome;
     private String email;
     private String senha;
-    private List<EnderecoRequestDTO> enderecos;
-    private List<TelefoneRequestDTO> telefones;
+    private List<EnderecoResponseDTO> enderecos;
+    private List<TelefoneResponseDTO> telefones;
 }

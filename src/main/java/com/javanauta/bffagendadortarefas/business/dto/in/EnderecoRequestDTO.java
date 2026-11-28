@@ -9,7 +9,6 @@ import lombok.*;
 @Builder
 public class EnderecoRequestDTO {
 
-
     private String rua;
     private Long numero;
     private String complemento;
